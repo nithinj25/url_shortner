@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Money Lens: Finance Interview Questions</title>
+<meta name="description" content="Private equity, M&amp;A, valuation and accounting interview questions with model answers, worked examples and common mistakes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE professional reference: calm, exact, like a bank's training manual made readable
+   IDEA a question bank organised like a course: topics, questions, one page per answer
+   PICTURE the latest episode in a phone frame beside the hero; topic cards as the map of the site
+   COLOUR white ground, ink text, lens teal for structure, teal wash for panels, coral only for calls to action
+   TYPE Space Grotesk headings + Inter body (the logo's fonts)
+   LAYOUT hero + search; topic cards; sidebar filters + question list; question pages with prev/next */
+:root{color-scheme:light;--bg:#FFFFFF;--wash:#F2F8F7;--wash2:#E7F3F1;--ink:#0E1A24;--soft:#4A5663;--line:#DCE6E4;--teal:#0F6E66;--teal2:#0B5A53;--coral:#FF7A59}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.02em;margin:0}
+a{color:var(--teal)}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px)}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px}
+.mark{width:34px;height:34px;background:var(--teal);position:relative;flex:none}
+.mark::after{content:"";position:absolute;right:5px;top:5px;width:10px;height:10px;border-radius:50%;border:2.5px solid #fff;box-sizing:border-box}
+.links{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+.links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.links a:hover{color:var(--teal)}
+.cta{background:var(--teal);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 18px;border-radius:8px}
+.cta:hover{background:var(--teal2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:8px;font:inherit;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:1.5px solid var(--teal)}
+.btn.pri{background:var(--teal);color:#fff}.btn.pri:hover{background:var(--teal2)}
+.btn.sec{background:#fff;color:var(--teal)}.btn.sec:hover{background:var(--wash)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.hero{background:var(--wash)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
+.eyebrow{font-weight:600;color:var(--teal);font-size:15px;margin:0 0 12px}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;text-wrap:balance;margin-bottom:16px}
+.lead{font-size:18px;color:var(--soft);max-width:36em;margin:0 0 26px}
+.searchbox{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:0 14px;max-width:560px}
+.searchbox:focus-within{border-color:var(--teal)}
+.searchbox svg{flex:none}
+.searchbox input{border:0;outline:0;font:inherit;font-size:16px;padding:14px 0;width:100%;background:transparent;color:var(--ink)}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.stats{display:flex;gap:32px;margin-top:28px;flex-wrap:wrap}
+.stats b{display:block;font-family:'Space Grotesk',sans-serif;font-size:28px;line-height:1}
+.stats span{font-size:14px;color:var(--soft)}
+.ep{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center}
+.eps{display:flex;flex-direction:column;gap:14px}
+.ep video{width:150px;aspect-ratio:9/16;border-radius:10px;background:var(--wash2);display:block;object-fit:cover}
+.ep.small{grid-template-columns:96px minmax(0,1fr);padding:14px}.ep.small video{width:96px}.ep.small h3{font-size:17px;margin:4px 0 6px}.ep.small p{display:none}
+.soon{width:150px;aspect-ratio:9/16;border-radius:10px;background:var(--teal);display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:14px;color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;position:relative}
+.mark.big{position:absolute;right:12px;top:12px;width:22px;height:22px;background:transparent;border:4px solid #fff;border-radius:50%}
+.mark.big::after{display:none}
+.ep small{color:var(--teal);font-weight:600;font-size:13px}
+.ep h3{font-size:20px;line-height:1.2;margin:6px 0 8px}
+.ep p{margin:0 0 12px;font-size:14px;color:var(--soft)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sec-h h2{font-size:clamp(26px,3vw,34px)}
+.sec-h p{margin:6px 0 0;color:var(--soft)}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.topic{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;cursor:pointer;text-align:left;font:inherit}
+.topic:hover{border-color:var(--teal);background:var(--wash)}
+.topic b{display:block;font-family:'Space Grotesk',sans-serif;font-size:19px;margin-bottom:6px}
+.topic span{display:block;font-size:14px;color:var(--soft)}
+.topic em{display:block;font-style:normal;font-size:13px;font-weight:600;color:var(--teal);margin-top:12px}
+.bank{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px;align-items:start}
+aside{position:sticky;top:96px;display:flex;flex-direction:column;gap:22px}
+aside h4{margin:0 0 8px;font-size:13px;color:var(--soft);font-weight:600}
+.flt{display:flex;flex-direction:column;gap:2px}
+.flt button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:transparent;border:0;border-radius:8px;padding:9px 12px;cursor:pointer;min-height:40px}
+.flt button:hover{background:var(--wash)}
+.flt button[aria-pressed=true]{background:var(--wash2);color:var(--teal2);font-weight:600}
+.flt i{font-style:normal;font-size:13px;color:var(--soft)}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 6px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.row:hover{background:var(--wash)}
+.row .n{font-family:'Space Grotesk',sans-serif;font-weight:600;color:var(--soft);font-size:15px;font-variant-numeric:tabular-nums}
+.row b{display:block;font-weight:600;font-size:17px;line-height:1.35}
+.row .m{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--wash2);color:var(--teal2);white-space:nowrap}
+.tag.lv{background:#F1F3F5;color:var(--soft)}
+.tag.vd{background:#FFE9E2;color:#B4401F}
+.row .go{color:var(--teal);font-weight:600;font-size:14px;white-space:nowrap}
+.empty{padding:40px 10px;color:var(--soft)}
+/* question page */
+.crumb{font-size:14px;color:var(--soft);margin-bottom:18px}
+.crumb a{color:var(--soft)}
+.qpage{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:44px;align-items:start}
+.qpage h1{font-size:clamp(30px,4vw,44px);margin-bottom:14px}
+.qmeta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.block{margin-bottom:30px}
+.block h2{font-size:20px;margin-bottom:10px}
+.short{font-size:18px;line-height:1.6;background:var(--wash);border-left:4px solid var(--teal);padding:18px 20px;border-radius:0 10px 10px 0;margin:0}
+.block ol{margin:0;padding-left:22px}.block li{margin:8px 0}
+.example{border:1px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+.example p{margin:0}
+.mistake{border:1px solid #F7C9BA;background:#FFF5F1;border-radius:10px;padding:16px 18px}
+.mistake p{margin:0}
+.side{position:sticky;top:96px;display:flex;flex-direction:column;gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{font-size:16px;margin-bottom:8px}
+.card p{margin:0;font-size:15px;color:var(--soft)}
+.card ul{margin:0;padding:0;list-style:none}.card li{margin:8px 0;font-size:15px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:36px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
+.pager a{text-decoration:none;max-width:48%}
+.pager small{display:block;color:var(--soft);font-size:13px}
+.pager b{color:var(--ink);font-weight:600}
+.copy{font:inherit;font-size:14px;font-weight:600;color:var(--teal);background:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;min-height:40px}
+.about{background:var(--wash)}
+.about .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.about h3{font-size:19px;margin-bottom:8px}
+.about p{margin:0;color:var(--soft)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:28px}
+[hidden]{display:none!important}
+@media(max-width:900px){.hero .wrap,.qpage,.bank,.about .wrap{grid-template-columns:minmax(0,1fr)}aside,.side{position:static}aside{flex-direction:row;flex-wrap:wrap}.flt{flex-direction:row;flex-wrap:wrap;gap:6px}.flt button{width:auto;border:1px solid var(--line)}}
+@media(max-width:600px){.links{display:none}nav .wrap{flex-wrap:nowrap;gap:12px}.cta{margin-left:auto;padding:9px 14px;font-size:14px;white-space:nowrap}.logo{font-size:17px}.ep{grid-template-columns:110px minmax(0,1fr)}.eps{display:flex;flex-direction:column;gap:14px}
+.ep video{width:150px;aspect-ratio:9/16;border-radius:10px;background:var(--wash2);display:block;object-fit:cover}
+.ep.small{grid-template-columns:96px minmax(0,1fr);padding:14px}.ep.small video{width:96px}.ep.small h3{font-size:17px;margin:4px 0 6px}.ep.small p{display:none}
+.soon{width:110px}.row{grid-template-columns:32px minmax(0,1fr)}.row .go{display:none}}
+.eps .ep:nth-child(n+4){display:none}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>The Money Lens</a>
+  <div class="links"><a href="#topics">Topics</a><a href="#questions">Questions</a><a href="#episodes">Latest episode</a><a href="#about">About</a></div>
+  <a class="cta" href="#questions">Browse questions</a>
+</div></nav>
+
+<div id="home">
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <p class="eyebrow">Finance interview preparation</p>
+    <h1>Finance interview questions, answered clearly.</h1>
+    <p class="lead">Private equity, M&amp;A, valuation and accounting questions, each with a model answer, a worked example and the mistake that costs candidates the offer.</p>
+    <label class="searchbox" for="q">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4A5663" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+      <input id="q" type="search" placeholder="Search questions, e.g. LBO, DCF, goodwill" autocomplete="off">
+    </label>
+    <div class="acts"><a class="btn pri" href="#questions">Browse all questions</a><a class="btn sec" href="#topics">Browse by topic</a></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="eps" id="episodes">
+    <div class="ep">
+      <video src="video/q010.mp4" poster="video/q010-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>New · Debt Series Ep 1 · Q.010</small>
+        <h3>Same debt. Why is only one called risky?</h3>
+        <p>Adani and Reliance each owe about ₹3.7 lakh crore. How to judge a company's capital structure in four steps.</p>
+        <a class="btn sec" href="#q-capital-structure">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q008.mp4" poster="video/q008-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 008 · Accounting</small>
+        <h3>Depreciation goes up. Walk me through the three statements.</h3>
+        <p>Expenses rise by ₹100, and cash goes up by ₹25. The IB technical question most candidates get wrong.</p>
+        <a class="btn sec" href="#q-depreciation">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q007.mp4" poster="video/q007-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 007 · IPO</small>
+        <h3>An IPO is only 70% subscribed. How can it still list?</h3>
+        <p>Swara Baby Products got about 70% of the bids it needed, and still listed on 9 December. The rule most people miss.</p>
+        <a class="btn sec" href="#q-min-subscription">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q006.mp4" poster="video/q006-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 006 · IPO</small>
+        <h3>Same revenue. Which is the bigger business?</h3>
+        <p>OYO vs MakeMyTrip: gross vs net revenue.</p>
+        <a class="btn sec" href="#q-gross-vs-net">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q005.mp4" poster="video/q005-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 005 · Valuation</small>
+        <h3>How do you value a company that loses money?</h3>
+        <p>Zomato lost ₹816 crore in FY21. On its first day of trading, the market valued it at over ₹1 lakh crore. Here's how.</p>
+        <a class="btn sec" href="#q-negative-earnings">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q004.mp4" poster="video/q004-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 004 · M&amp;A</small>
+        <h3>What is goodwill?</h3>
+        <p>AOL and Time Warner reported a $99 billion loss, yet no cash left the bank. The box on the balance sheet that explains it.</p>
+        <a class="btn sec" href="#q-goodwill">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q003.mp4" poster="video/q003-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 003 · M&amp;A</small>
+        <h3>Accretive or dilutive?</h3>
+        <p>Facebook rejected him for a job, then paid $19 billion for his company. What it did to every shareholder's slice.</p>
+        <a class="btn sec" href="#q-accretion">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q002.mp4" poster="video/q002-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 002 · M&amp;A</small>
+        <h3>What happens to your shares in M&amp;A?</h3>
+        <p>You own 100 Activision shares. Microsoft offers $95. Follow your shares from offer to payout.</p>
+        <a class="btn sec" href="#q-premium">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q001.mp4" poster="video/q001-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Episode 001 · LBO &amp; PE</small>
+        <h3>Walk me through an LBO</h3>
+        <a href="#q-lbo-walkthrough">Read the answer →</a>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section class="band" id="topics"><div class="wrap">
+  <div class="sec-h"><div><h2>Browse by topic</h2><p>Start with the core questions in each area, then move to the harder ones.</p></div></div>
+  <div class="topics" id="topicCards"></div>
+</div></section>
+
+<section class="band" id="questions" style="padding-top:0"><div class="wrap">
+  <div class="sec-h"><div><h2>Question bank</h2><p id="count"></p></div></div>
+  <div class="bank">
+    <aside>
+      <div><h4>Topic</h4><div class="flt" id="fTopic"></div></div>
+      <div><h4>Level</h4><div class="flt" id="fLevel"></div></div>
+    </aside>
+    <div class="list" id="list"></div>
+  </div>
+</div></section>
+
+<section class="about band" id="about"><div class="wrap">
+  <div><h3>What this is</h3><p>A free reference for anyone preparing for finance interviews. Each answer is written the way a strong candidate would say it out loud.</p></div>
+  <div><h3>How episodes work</h3><p>Every Instagram episode starts with a real deal people have heard of, turns it into the interview question it hides, and works through the answer with numbers.</p></div>
+  <div><h3>Who's behind it</h3><p>The Money Lens is run by an MBA in Finance and Business Analytics. Questions reflect what is commonly asked; no single firm is implied.</p></div>
+</div></section>
+</div>
+
+<main id="qview" class="band" hidden><div class="wrap" id="qbody"></div></main>
+
+<footer><div class="wrap">
+  <span>© 2026 The Money Lens · Money, in focus.</span>
+  <span>Educational content only. Not investment advice.</span>
+</div></footer>
+
+<script>
+{
+const T={pe:"LBO & private equity",ma:"M&A",val:"Valuation",acc:"Accounting",fit:"Fit & deal discussion",cap:"Capital structure & debt"};
+const TD={pe:"Leveraged buyouts, returns and what PE funds look for.",ma:"Premiums, accretion, synergies and deal structure.",val:"DCF, multiples and enterprise value.",acc:"The three statements and how they connect.",fit:"Why this career, and how to discuss a deal.",cap:"How much debt is too much, and how to judge it."};
+const L=["Core","Intermediate","Advanced"];
+const Q=[
+{id:"lbo-walkthrough",t:"pe",l:0,vid:"video/q001.mp4",ep:"Q.001",q:"Walk me through an LBO.",
+s:"A private equity fund buys a company using a small amount of its own equity and a large amount of debt that sits on the company's balance sheet. The company's cash flow repays that debt over three to seven years, and the fund then sells. Returns come from debt paydown, EBITDA growth and any rise in the exit multiple.",
+h:["Purchase price: an entry multiple times EBITDA.","Funding: equity from the fund, debt raised by the company.","Holding period: cash flow repays debt while the business grows.","Exit: sale value minus remaining debt is the fund's equity.","Returns: multiple of money (MoM) and IRR."],
+e:"Buy at 8x EBITDA of ₹125 Cr = ₹1,000 Cr, funded with ₹300 Cr equity and ₹700 Cr debt. By year 5, EBITDA is ₹160 Cr and debt is ₹400 Cr. Exit at 8x = ₹1,280 Cr, less ₹400 Cr debt = ₹880 Cr. That is 2.9x the equity, about 24% IRR.",
+m:"Saying the fund borrows the money. The debt is raised by and sits on the target company, which is the defining feature of a leveraged buyout.",
+a:"PE associate interviews (almost always); IB analyst technical rounds"},
+{id:"lbo-levers",t:"pe",l:0,q:"What are the three drivers of returns in an LBO?",
+s:"Debt paydown, EBITDA growth and multiple expansion. Strong funds underwrite returns on the first two and treat multiple expansion as upside, because the market sets the multiple.",
+h:["Debt paydown: each rupee of debt repaid is a rupee of equity value gained.","EBITDA growth: revenue growth or margin improvement, multiplied by the exit multiple.","Multiple expansion: selling at a higher EV/EBITDA than the entry multiple."],
+e:"In the ₹1,000 Cr example the ₹580 Cr gain splits into ₹300 Cr from debt paydown, ₹280 Cr from EBITDA growth (₹35 Cr × 8x) and ₹0 from the multiple.",
+m:"Building the base case on multiple expansion. Interviewers read that as hoping rather than underwriting.",
+a:"PE associate interviews; case study debriefs"},
+{id:"lbo-candidate",t:"pe",l:1,q:"What makes a good LBO candidate?",
+s:"Stable, predictable cash flow that can service debt, low capital expenditure, a defensible market position, capable management, room to improve margins, little existing debt and a clear exit route.",
+h:["Start with cash flow: it pays the interest and the principal.","Then capital intensity: low capex and working capital needs leave more free cash flow.","Then the business: market position, management, operational upside.","Finish with the exit: strategic buyers, other funds or an IPO."],
+e:"A mature software company with recurring subscription revenue and low capex is a classic candidate. A cash-burning early-stage startup is not, whatever its growth rate.",
+m:"Choosing a high-growth, loss-making company. Growth without cash flow cannot carry debt.",
+a:"PE associate and senior associate interviews"},
+{id:"capital-structure",t:"cap",l:1,vid:"video/q010.mp4",ep:"Q.010",q:"How do you judge a company's capital structure?",
+s:"Never stop at total debt. Subtract cash to get net debt, compare net debt with yearly earnings (net debt ÷ EBITDA), and match the debt to how steady the business's cash flows are. Then check the holding company separately from the operating companies. There is no single right amount of debt.",
+h:["Define it: the mix of debt and equity funding the business.","Net debt = total debt − cash.","Leverage = net debt ÷ EBITDA (years of earnings to repay).","Business type: long-life infrastructure can carry more debt than cyclical businesses.","Holding company vs group companies."],
+e:"In March 2026, Adani's portfolio and Reliance each had roughly ₹3.7 lakh crore of gross debt. Reliance held about ₹2.5 lakh crore of cash (net debt ₹1.25 lakh crore, ~0.6x EBITDA of ₹2.08 lakh crore). Adani held about ₹56,000 crore (net debt/EBITDA 3.3x on ₹94,834 crore). Tata Sons, the holding company, had zero debt, while group companies still borrow.",
+m:"Comparing total debt alone, without netting cash or comparing with earnings.",
+a:"IB, credit and equity research interviews"},
+{id:"lbo-debt",t:"pe",l:1,q:"Why does more debt increase returns, and why not use 100% debt?",
+s:"Debt is cheaper than equity and interest is tax-deductible, so a smaller equity cheque captures the same gain and the return on equity rises. But interest is a fixed annual obligation, lenders cap leverage, and too much debt means one weak year can cause a default.",
+h:["Explain the mechanism: same gain, smaller equity base.","Add the tax shield on interest.","Then the limits: lender covenants, interest coverage, refinancing risk."],
+e:"The same ₹580 Cr gain on ₹300 Cr of equity is 2.9x; on ₹500 Cr of equity it is about 2.2x. Twitter's interest rose from under $0.1B to about $1.2B a year after its 2022 buyout. Toys \"R\" Us, bought in a 2005 LBO, filed for bankruptcy in 2017.",
+m:"Saying more debt is always better. Always name the risk and the lender's limits.",
+a:"PE and leveraged finance interviews"},
+{id:"irr-mental",t:"pe",l:1,q:"How do you estimate IRR quickly?",
+s:"Use multiple-of-money benchmarks: 2x in 3 years is about 26%, 2x in 5 years about 15%, 3x in 5 years about 25%. The rule of 72 (72 ÷ IRR ≈ years to double) gets you close.",
+h:["State the multiple of money and the holding period.","Anchor to the nearest benchmark.","Adjust up or down and give a rounded answer."],
+e:"2.9x over 5 years sits just below the 3x benchmark, so about 24%.",
+m:"Quoting an IRR without the holding period. 3x in 3 years and 3x in 7 years are very different deals.",
+a:"PE paper LBO tests and modelling tests"},
+{id:"paper-lbo",t:"pe",l:2,q:"Walk me through a paper LBO.",
+s:"A paper LBO is a simplified LBO done by hand in a few minutes. Set the purchase price, split it into debt and equity, project EBITDA and debt paydown, calculate the exit equity, then the multiple of money and IRR.",
+h:["Purchase price = entry multiple × EBITDA.","Debt and equity split, usually 50–70% debt.","Project EBITDA growth and cumulative cash for debt repayment.","Exit value = exit multiple × final EBITDA, minus remaining debt.","MoM = exit equity ÷ entry equity; convert to IRR with benchmarks."],
+e:"EBITDA ₹50 Cr at 10x = ₹500 Cr. Debt ₹300 Cr, equity ₹200 Cr. EBITDA grows to ₹70 Cr in 5 years and ₹150 Cr of debt is repaid. Exit at 10x = ₹700 Cr, less ₹150 Cr debt = ₹550 Cr. 550 ÷ 200 = 2.75x, about 22% IRR.",
+m:"Losing time on precision. Round numbers and talk through each step.",
+a:"PE associate on-site rounds"},
+{id:"ebitda-why",t:"pe",l:0,q:"Why do PE firms focus on EBITDA?",
+s:"EBITDA is a rough proxy for operating cash flow that ignores capital structure and accounting choices on depreciation, so it compares companies fairly. Lenders also size debt as a multiple of EBITDA, and deals are priced on EV/EBITDA.",
+h:["Proxy for cash flow before financing.","Comparable across companies with different debt and tax.","The basis for debt sizing and valuation multiples.","Name its limits: it ignores capex, working capital and leases."],
+e:"A company with ₹100 Cr EBITDA but ₹80 Cr of annual capex generates far less cash than one with ₹100 Cr EBITDA and ₹10 Cr capex.",
+m:"Treating EBITDA as cash flow. Always mention capex and working capital.",
+a:"PE and IB first rounds"},
+{id:"premium",t:"ma",l:0,vid:"video/q002.mp4",ep:"Q.002",q:"Why would a buyer pay a premium over the share price?",
+s:"The buyer is acquiring control, and with control it can capture synergies the market price does not reflect. A premium is also needed to persuade enough shareholders to sell, and competing bidders push it higher.",
+h:["Control: the right to change strategy, management and costs.","Synergies: the value only this buyer can create.","Competition and shareholder approval."],
+e:"Microsoft offered $95 a share in cash for Activision Blizzard in January 2022, a 45% premium to the $65.39 Friday close, valuing the deal at $68.7 billion. Simple version: a company worth ₹1,000 Cr (₹100 a share) is bought at ₹130, a ₹300 Cr premium. If combined cost savings are ₹50 Cr a year and worth 10x, synergies are ₹500 Cr, so the buyer is still ₹200 Cr ahead.",
+m:"Not linking the premium to synergies.",
+a:"IB analyst and corporate development interviews"},
+{id:"accretion",t:"ma",l:1,vid:"video/q003.mp4",ep:"Q.003",q:"Is this deal accretive or dilutive?",
+s:"A deal is accretive if the buyer's earnings per share rise after the deal and dilutive if they fall. In an all-stock deal, if the buyer's P/E is higher than the P/E paid for the target, it is accretive before synergies.",
+h:["State the definition: the effect on the buyer's EPS.","All-stock: compare P/E ratios.","All-cash: compare the after-tax cost of cash with the target's earnings yield (1 ÷ P/E).","Note that accretion is not the same as value creation."],
+e:"Facebook paid for WhatsApp in 2014 with $4 billion in cash and 183.9 million new Facebook shares worth $12 billion. WhatsApp had lost $138 million the year before, so more shares and no added profit meant lower EPS: dilutive. Yet WhatsApp now has over 3 billion monthly users. Cash example: a target bought at 10x P/E has a 10% earnings yield; if debt costs 6% after tax, a debt-funded purchase is accretive.",
+m:"Comparing P/E ratios in a cash deal. Use cost of cash against earnings yield.",
+a:"IB analyst interviews; M&A group technicals"},
+{id:"synergies",t:"ma",l:1,q:"Which synergies are more reliable, cost or revenue?",
+s:"Cost synergies. They are within management's control, such as closing duplicate sites or combining purchasing, and they arrive faster. Revenue synergies depend on customers behaving as the model hopes, so buyers and investors discount them heavily.",
+h:["Define both types with one example each.","Explain why cost synergies are more certain.","Mention integration costs, which offset synergies early on."],
+e:"Merging two banks can cut duplicate branches within a year; cross-selling insurance to the combined customer base may take years and may never fully happen.",
+m:"Counting full revenue synergies in year one.",
+a:"Corporate development and IB M&A interviews"},
+{id:"arb-spread",t:"ma",l:1,q:"Why does a target trade below the offer price after a deal is announced?",
+s:"Because the deal might not close. The gap between the offer price and the trading price, the merger arbitrage spread, reflects the risk of regulators blocking the deal, financing failing or shareholders voting no, plus the time value of waiting for the money.",
+h:["Define the spread: offer price minus current price.","Name the risks: regulatory, financing, shareholder approval.","Add time value: money received months later is worth less today.","Bigger perceived risk means a wider spread."],
+e:"After Microsoft offered $95 for Activision in January 2022, the stock traded around $83, a gap of about $12. The deal took until 13 October 2023 to close after regulatory challenges.",
+m:"Saying the market made a mistake. The spread is the market pricing risk and time.",
+a:"IB M&A, hedge fund and event-driven interviews"},
+{id:"stock-cash",t:"ma",l:0,q:"When would a buyer pay in stock instead of cash?",
+s:"When its own shares are highly valued, when it lacks cash or debt capacity, or when it wants the target's shareholders to share the risk. Cash is preferred when financing is cheap, the buyer is confident, or it wants to avoid diluting ownership.",
+h:["Buyer's view: cost of each currency.","Seller's view: certainty of cash versus upside in stock.","Mixed consideration is common."],
+e:"A tech company trading at a high multiple may use stock as an expensive currency; a cash-rich company buying a smaller rival usually pays cash.",
+m:"Ignoring the seller. Certainty of cash often wins competitive auctions.",
+a:"IB analyst interviews"},
+{id:"goodwill",t:"ma",l:2,vid:"video/q004.mp4",ep:"Q.004",q:"What is goodwill and how is it created?",
+s:"Goodwill is the purchase price minus the fair value of the target's identifiable net assets. It reflects brand, workforce and expected synergies, and under IFRS and US GAAP it is tested for impairment rather than amortised.",
+h:["Write up assets and liabilities to fair value.","Record identifiable intangibles separately (brands, customer lists).","The remainder of the price is goodwill.","Impairment is tested at least annually."],
+e:"Paying ₹1,000 Cr for a company with ₹700 Cr of identifiable net assets at fair value creates ₹300 Cr of goodwill. Real case: after AOL bought Time Warner in 2000, the dot-com crash forced write-downs that produced a $98.7 billion net loss for 2002, with no cash leaving the bank.",
+m:"Saying goodwill is amortised every year under IFRS or US GAAP.",
+a:"IB and transaction services interviews"},
+{id:"strategic-pe",t:"ma",l:1,q:"Why can a strategic buyer usually pay more than a PE fund?",
+s:"A strategic buyer can capture synergies with its existing business and often has a lower cost of capital and a longer horizon. A PE fund must hit a target return within a fixed holding period, which caps what it can pay.",
+h:["Synergies available only to the strategic.","Cost of capital and investment horizon.","The PE fund's return hurdle sets its maximum price."],
+e:"A competitor that can close the target's head office and combine sales teams can justify a higher price than a fund that must earn about 20% a year on its own.",
+m:"Assuming PE funds always lose. In frothy debt markets, funds can outbid strategics.",
+a:"PE and IB interviews"},
+{id:"dcf",t:"val",l:0,q:"Walk me through a DCF.",
+s:"Project unlevered free cash flow for five to ten years, estimate a terminal value, and discount everything back at the WACC to get enterprise value. Subtract net debt to get equity value, then divide by diluted shares for value per share.",
+h:["Unlevered FCF = EBIT × (1 − tax) + D&A − capex − increase in working capital.","Terminal value by perpetuity growth or exit multiple.","Discount at WACC.","Bridge from enterprise value to equity value."],
+e:"Perpetuity growth terminal value = final-year FCF × (1 + g) ÷ (WACC − g). It is often more than half of the total value, so test it carefully.",
+m:"Discounting unlevered cash flow at the cost of equity. Match the cash flow to the discount rate.",
+a:"IB analyst, equity research and PE interviews"},
+{id:"ev-equity",t:"val",l:0,q:"What is the difference between enterprise value and equity value?",
+s:"Equity value is what shareholders own. Enterprise value is the value of the whole business to all capital providers. Enterprise value = equity value + debt + preferred stock + minority interest − cash.",
+h:["Define each in one line.","Give the bridge.","Explain which multiples pair with which."],
+e:"Like a house: equity value is your share after the mortgage; enterprise value is the price of the whole house. Use EV with EBITDA or revenue, equity value with net income or EPS.",
+m:"Pairing enterprise value with P/E-style metrics.",
+a:"Almost every IB and PE first round"},
+{id:"methods",t:"val",l:1,q:"What are the main valuation methods, and which usually gives the highest value?",
+s:"Comparable companies, precedent transactions and DCF, with LBO analysis as a floor for financial buyers. Precedent transactions usually come out highest because they include a control premium.",
+h:["Comparable companies: what similar listed companies trade at.","Precedent transactions: what buyers paid in past deals.","DCF: intrinsic value from projected cash flows.","LBO: what a financial buyer could pay and still hit its return."],
+e:"A football field chart shows all four ranges side by side so a board can see where an offer sits.",
+m:"Saying DCF is always the highest or lowest. It depends on the assumptions.",
+a:"IB analyst interviews"},
+{id:"negative-earnings",t:"val",l:2,vid:"video/q005.mp4",ep:"Q.005",q:"How would you value a company with negative earnings?",
+s:"Use metrics that sit above the losses, such as EV/Revenue or EV/Gross profit compared with peers, and a DCF that projects far enough out for the business to reach steady-state margins. Industry metrics like users or bookings can support the view.",
+h:["Explain why P/E and EV/EBITDA do not work.","Revenue and gross profit multiples against peers.","A longer DCF to steady-state profitability.","Sense-check with operating metrics."],
+e:"Zomato lost ₹816 crore in FY21, yet listed in July 2021 at over ₹1 lakh crore, more than thirty times its roughly ₹2,000 crore of revenue. Investors were pricing order-level economics and the path to profit, which arrived in the June 2023 quarter (₹2 crore).",
+m:"Forcing an EV/EBITDA multiple onto negative EBITDA.",
+a:"IB, VC and growth equity interviews"},
+{id:"gross-vs-net",t:"acc",l:2,vid:"video/q006.mp4",ep:"Q.006",q:"Two companies have the same revenue. How do you tell which is the bigger business?",
+s:"Look past revenue to gross bookings, because revenue depends on whether the company acts as principal (records the full sale) or agent (records only its commission). Compare on bookings and on what each keeps per ₹100 booked, then check the quality of profit.",
+h:["Gross bookings, not revenue, show the size of the business.","Principal vs agent: who carries the inventory and risk?","Gross revenue brings the costs with it: compare margins on bookings.","Strip one-offs like deferred tax credits from profit."],
+e:"OYO and MakeMyTrip each reported about ₹9,400 crore of FY26 revenue. But OYO's bookings were ₹30,687 crore and MakeMyTrip's ₹93,518 crore. OYO records the full room price on hotels it runs, so its revenue is about 30% of bookings vs about 10% for MakeMyTrip. OYO's ₹994 crore FY26 profit included a ₹678 crore deferred tax credit.",
+m:"Calling the company with the higher revenue-to-bookings ratio the bigger business.",
+a:"IB, equity research and consulting interviews"},
+{id:"min-subscription",t:"fit",l:2,vid:"video/q007.mp4",ep:"Q.007",q:"An IPO is only 70% subscribed. How can it still list?",
+s:"SEBI's 90% minimum subscription applies to the fresh issue, not the offer for sale. If demand falls short, the company fills 90% of the fresh issue first and the OFS shrinks, so sellers take the hit while the company still raises its capital.",
+h:["State the rule: 90% minimum subscription, or refunds.","Split the issue: fresh issue vs offer for sale.","The rule applies to the fresh issue only.","Allocation order: fresh issue first, then OFS."],
+e:"Swara Baby Products (a FirstCry company) planned ₹800 crore: ₹500 crore fresh and ₹300 crore OFS. Overall bids were about 0.70x. The company allotted ₹450 crore of fresh issue (90%) and the OFS fell to ₹181.69 crore, so the IPO shrank to ₹632 crore and listed on 9 December 2026.",
+m:"Saying an IPO below 90% subscription must always be withdrawn.",
+a:"ECM, IB and equity research interviews"},
+{id:"wacc",t:"val",l:1,q:"What is WACC and how do you calculate it?",
+s:"WACC is the blended cost of a company's capital: the cost of equity and the after-tax cost of debt, weighted by their share of the capital structure. The cost of equity usually comes from CAPM: risk-free rate + beta × equity risk premium.",
+h:["Weights from market values of equity and debt.","Cost of equity from CAPM.","Cost of debt after tax: pre-tax rate × (1 − tax rate).","Combine the two."],
+e:"70% equity at 14% and 30% debt at 9% pre-tax with 25% tax: 0.7 × 14% + 0.3 × 6.75% ≈ 11.8%.",
+m:"Forgetting to tax-adjust the cost of debt.",
+a:"IB and corporate finance interviews"},
+{id:"three-statements",t:"acc",l:0,q:"Walk me through the three financial statements.",
+s:"The income statement shows revenue, expenses and net income over a period. The balance sheet shows assets, liabilities and equity at a point in time. The cash flow statement starts from net income, adjusts for non-cash items and working capital, then adds investing and financing flows to show the change in cash.",
+h:["Describe each statement in one sentence.","Then the links: net income to retained earnings and to the cash flow statement.","Ending cash on the cash flow statement becomes cash on the balance sheet."],
+e:"If net income is ₹10 Cr and depreciation is ₹3 Cr, operating cash flow starts at ₹13 Cr before working capital changes.",
+m:"Describing each statement alone. Interviewers want the links.",
+a:"Every IB first round"},
+{id:"depreciation",t:"acc",l:1,vid:"video/q008.mp4",ep:"Q.008",q:"Depreciation rises by ₹10. Walk me through the three statements (25% tax).",
+s:"Operating income falls by ₹10 and net income by ₹7.50. On the cash flow statement, net income is down ₹7.50 but the ₹10 depreciation is added back, so cash rises ₹2.50. On the balance sheet, cash is up ₹2.50 and PP&E down ₹10, so assets fall ₹7.50, matched by a ₹7.50 fall in retained earnings.",
+h:["Income statement first.","Cash flow statement: add back the non-cash charge.","Balance sheet: check that both sides move by the same amount."],
+e:"The cash increase is purely the tax saving: ₹10 × 25% = ₹2.50. In the Q.008 video we use ₹100: net income −₹75, cash +₹25, assets and equity −₹75. Try it with ₹200: cash rises ₹50.",
+m:"Saying cash goes down. The tax shield means it rises.",
+a:"IB analyst technical rounds"},
+{id:"working-capital",t:"acc",l:1,q:"What is working capital, and why does it matter in a deal?",
+s:"Operating working capital is current operating assets (receivables, inventory) minus current operating liabilities (payables). An increase uses cash. In deals, buyer and seller agree a normal level, the working capital peg, and adjust the price if the actual level at closing differs.",
+h:["Define it and say what an increase means for cash.","Explain seasonality and why a peg is needed.","Explain the closing price adjustment."],
+e:"If the peg is ₹50 Cr and the company closes with ₹40 Cr, the buyer usually pays ₹10 Cr less.",
+m:"Including cash and debt in operating working capital.",
+a:"PE, transaction services and IB interviews"},
+{id:"why-pe",t:"fit",l:0,q:"Why private equity?",
+s:"Give a specific reason tied to your experience: you want to own the outcome of an investment, not just advise on it, and you are interested in how businesses actually improve. Back it with one concrete example from your work or a deal you followed.",
+h:["What draws you to the investor's seat.","Proof: related work you have done.","Why now, and why this firm."],
+e:"Name one deal you studied and the question you would have asked management as the investor.",
+m:"Talking about money or prestige.",
+a:"Every PE interview, usually first"},
+{id:"pitch-deal",t:"fit",l:1,q:"Pitch me a deal you have followed recently.",
+s:"Pick one deal and cover who bought what, for how much and at what multiple, why the buyer did it, how it was financed, and whether you think it was a good deal. Have one key risk ready.",
+h:["The facts: buyer, target, price, multiple.","The thesis: why the buyer did it.","The financing structure.","Your view and the main risk."],
+e:"Twitter, 2022: a $44B buyout with about $13B of debt placed on the company, raising its annual interest to about $1.2B. Risk: interest absorbing most of the cash flow.",
+m:"Choosing a deal you cannot discuss beyond the headline.",
+a:"PE and IB interviews, especially later rounds"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const $=id=>document.getElementById(id);
+let topic="all",level="all",term="";
+const count=k=>Q.filter(x=>x.t===k).length;
+$("stats").innerHTML=[[Q.length,"questions"],[Object.keys(T).length,"topics"],[Q.filter(x=>x.vid).length,"video episodes"]].map(([n,l])=>"<div><b>"+n+"</b><span>"+l+"</span></div>").join("");
+$("topicCards").innerHTML=Object.keys(T).map(k=>'<button class="topic" type="button" data-topic="'+k+'"><b>'+esc(T[k])+'</b><span>'+esc(TD[k])+'</span><em>'+count(k)+' questions</em></button>').join("");
+function filters(){
+  $("fTopic").innerHTML=[["all","All topics",Q.length],...Object.keys(T).map(k=>[k,T[k],count(k)])].map(([k,n,c])=>'<button type="button" data-ft="'+k+'" aria-pressed="'+(topic===k)+'"><span>'+esc(n)+'</span><i>'+c+'</i></button>').join("");
+  $("fLevel").innerHTML=[["all","All levels"],...L.map((n,i)=>[String(i),n])].map(([k,n])=>'<button type="button" data-fl="'+k+'" aria-pressed="'+(level===k)+'"><span>'+n+'</span></button>').join("");
+}
+function render(){
+  filters();
+  const t=term.toLowerCase();
+  const rows=Q.map((x,i)=>({...x,i})).filter(x=>(topic==="all"||x.t===topic)&&(level==="all"||String(x.l)===level)&&(!t||(x.q+" "+x.s+" "+T[x.t]).toLowerCase().includes(t)));
+  $("count").textContent=rows.length===Q.length?Q.length+" questions with model answers":rows.length+" of "+Q.length+" questions shown";
+  $("list").innerHTML=rows.length?rows.map(x=>'<a class="row" href="#q-'+x.id+'"><span class="n">'+String(x.i+1).padStart(2,"0")+'</span><span><b>'+esc(x.q)+'</b><span class="m"><span class="tag">'+esc(T[x.t])+'</span><span class="tag lv">'+L[x.l]+'</span>'+(x.vid?'<span class="tag vd">Video</span>':'')+'</span></span><span class="go">Read answer →</span></a>').join(""):'<p class="empty">No questions match. Try "LBO", "DCF" or "synergies", or clear the filters.</p>';
+}
+function page(id){
+  const i=Q.findIndex(x=>x.id===id); if(i<0){show(null);return}
+  const x=Q[i],p=Q[i-1],n=Q[i+1];
+  const rel=Q.filter(y=>y.t===x.t&&y.id!==x.id).slice(0,4);
+  $("qbody").innerHTML='<p class="crumb"><a href="#questions">Questions</a> / '+esc(T[x.t])+'</p><div class="qpage"><article><h1>'+esc(x.q)+'</h1><div class="qmeta"><span class="tag">'+esc(T[x.t])+'</span><span class="tag lv">'+L[x.l]+'</span>'+(x.vid?'<span class="tag vd">Video episode</span>':'')+'</div>'
+  +'<div class="block"><h2>The short answer</h2><p class="short">'+esc(x.s)+'</p></div>'
+  +'<div class="block"><h2>How to structure it</h2><ol>'+x.h.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol></div>'
+  +'<div class="block"><h2>Worked example</h2><div class="example"><p>'+esc(x.e)+'</p></div></div>'
+  +'<div class="block"><h2>Common mistake</h2><div class="mistake"><p>'+esc(x.m)+'</p></div></div>'
+  +'<button class="copy" type="button" id="copyBtn">Copy the short answer</button>'
+  +'<div class="pager">'+(p?'<a href="#q-'+p.id+'"><small>← Previous</small><b>'+esc(p.q)+'</b></a>':'<span></span>')+(n?'<a href="#q-'+n.id+'" style="text-align:right"><small>Next →</small><b>'+esc(n.q)+'</b></a>':'')+'</div></article>'
+  +'<div class="side"><div class="card"><h3>Typically asked in</h3><p>'+esc(x.a)+'</p></div>'
+  +(x.vid?'<div class="card"><h3>Watch episode '+esc(x.ep)+'</h3><p style="margin-bottom:12px">The 90-second visual version of this answer.</p><video src="'+esc(x.vid)+'" poster="'+esc(x.vid.replace('.mp4','-cover.jpg'))+'" controls playsinline preload="none" style="width:100%;border-radius:10px;aspect-ratio:9/16;object-fit:cover"></video></div>':'')
+  +'<div class="card"><h3>More in '+esc(T[x.t])+'</h3><ul>'+rel.map(y=>'<li><a href="#q-'+y.id+'">'+esc(y.q)+'</a></li>').join("")+'</ul></div></div></div>';
+  $("copyBtn").addEventListener("click",e=>{const b=e.currentTarget;navigator.clipboard.writeText(x.q+"\n\n"+x.s).then(()=>{b.textContent="Copied"},()=>{b.textContent="Copy not available here"})});
+  show(true);
+}
+function show(q){ $("home").hidden=!!q; $("qview").hidden=!q; }
+function route(){
+  const h=location.hash.slice(1);
+  if(h.startsWith("q-")){page(h.slice(2));window.scrollTo(0,0)}
+  else{show(null); if(h){const el=document.getElementById(h); if(el) el.scrollIntoView()}}
+}
+render();
+$("q").addEventListener("input",e=>{term=e.target.value;render()});
+$("q").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();$("questions").scrollIntoView()}});
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-ft]"); if(a){topic=a.dataset.ft;render();return}
+  const b=e.target.closest("[data-fl]"); if(b){level=b.dataset.fl;render();return}
+  const c=e.target.closest("[data-topic]"); if(c){topic=c.dataset.topic;level="all";render();$("questions").scrollIntoView();}
+});
+window.addEventListener("hashchange",route);
+route();
+}
+</script>
+</body>
+</html>
