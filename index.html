@@ -58,7 +58,8 @@ h1{font-size:clamp(34px,4.6vw,52px);line-height:1.08;text-wrap:balance;margin-bo
 .mark.big::after{display:none}
 .ep small{color:var(--teal);font-weight:600;font-size:13px}
 .ep h3{font-size:20px;line-height:1.2;margin:6px 0 8px}
-.ep p{margin:0 0 12px;font-size:14px;color:var(--soft)}
+.ep p{margin:0 0 4px;font-size:14px;color:var(--soft)}
+.eacts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}.eacts .btn{flex:1 1 auto;white-space:nowrap;padding:0 16px;font-size:14px;min-height:42px}
 .sec-h{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .sec-h h2{font-size:clamp(26px,3vw,34px)}
 .sec-h p{margin:6px 0 0;color:var(--soft)}
@@ -120,7 +121,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 [hidden]{display:none!important}
 @media(max-width:900px){.hero .wrap,.qpage,.bank,.about .wrap{grid-template-columns:minmax(0,1fr)}aside,.side{position:static}aside{flex-direction:row;flex-wrap:wrap}.flt{flex-direction:row;flex-wrap:wrap;gap:6px}.flt button{width:auto;border:1px solid var(--line)}}
 @media(max-width:600px){.links{display:none}nav .wrap{flex-wrap:nowrap;gap:12px}.cta{margin-left:auto;padding:9px 14px;font-size:14px;white-space:nowrap}.logo{font-size:17px}.ep{grid-template-columns:110px minmax(0,1fr)}.eps{display:flex;flex-direction:column;gap:14px}
-.ep video{width:150px;aspect-ratio:9/16;border-radius:10px;background:var(--wash2);display:block;object-fit:cover}
+.ep video{width:110px;aspect-ratio:9/16;border-radius:10px;background:var(--wash2);display:block;object-fit:cover}
 .ep.small{grid-template-columns:96px minmax(0,1fr);padding:14px}.ep.small video{width:96px}.ep.small h3{font-size:17px;margin:4px 0 6px}.ep.small p{display:none}
 .soon{width:110px}.row{grid-template-columns:32px minmax(0,1fr)}.row .go{display:none}}
 .eps .ep:nth-child(n+4){display:none}
@@ -155,8 +156,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>New · Case Solving for Finance · Ep 2/10</small>
         <h3>The paper LBO: 5 minutes, no calculator</h3>
         <p>The classic private equity interview test. Entry, exit, 3x and 25%, where the returns come from, and two twists.</p>
-        <a class="btn sec" href="#q-paper-lbo">Read the answer</a> <a class="btn pri" href="/download/case02.html">Free worksheet (PDF)</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-paper-lbo">Read the answer</a> <a class="btn pri" href="/download/case02.html">Free worksheet (PDF)</a></div>
     </div>
     <div class="ep small">
       <video src="video/q015.mp4" poster="video/q015-cover.jpg" controls playsinline preload="none"></video>
@@ -164,8 +165,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Equity research · Q.015</small>
         <h3>HDFC Bank at 13x. Cheap or broken?</h3>
         <p>Mean reversion, the theme of Motilal Oswal's 31st Wealth Creation Study, turned into the interview answer.</p>
-        <a class="btn sec" href="#q-mean-reversion">Read the answer</a> <a class="btn pri" href="/download/q015.html">Free worksheet (PDF)</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-mean-reversion">Read the answer</a> <a class="btn pri" href="/download/q015.html">Free worksheet (PDF)</a></div>
     </div>
     <div class="ep small">
       <video src="video/case01.mp4" poster="video/case01-cover.jpg" controls playsinline preload="none"></video>
@@ -173,8 +174,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Case Solving for Finance · Ep 1/10</small>
         <h3>How much would you pay for a chai stall?</h3>
         <p>A real investment banking valuation case, solved step by step: recap, clarify, sanity check, build, value.</p>
-        <a class="btn sec" href="#q-chai-stall">Read the answer</a> <a class="btn pri" href="/download/case01.html">Free worksheet (PDF)</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-chai-stall">Read the answer</a> <a class="btn pri" href="/download/case01.html">Free worksheet (PDF)</a></div>
     </div>
     <div class="ep small">
       <video src="video/q014.mp4" poster="video/q014-cover.jpg" controls playsinline preload="none"></video>
@@ -182,8 +183,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>IPO case · Q.014</small>
         <h3>PhonePe is back. Would you invest?</h3>
         <p>It pulled its IPO in March. Now it's profitable and asking for up to $15 billion. How to crack the case in four questions.</p>
-        <a class="btn sec" href="#q-ipo-comeback">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-ipo-comeback">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q013.mp4" poster="video/q013-cover.jpg" controls playsinline preload="none"></video>
@@ -191,8 +192,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Debt Series Ep 3 · Q.013</small>
         <h3>The company can't pay. Now what?</h3>
         <p>Vodafone Idea owed the government ₹1.58 lakh crore. Why the lender gave time, took a cut, and became a 49% owner.</p>
-        <a class="btn sec" href="#q-cant-repay">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-cant-repay">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q012.mp4" poster="video/q012-cover.jpg" controls playsinline preload="none"></video>
@@ -200,8 +201,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Debt Series Ep 2 · Q.012</small>
         <h3>Would you lend Adani ₹10,000 Cr more?</h3>
         <p>Five checks a credit analyst runs, with Adani Enterprises' September 2026 numbers.</p>
-        <a class="btn sec" href="#q-lend-more">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-lend-more">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q009.mp4" poster="video/q009-cover.jpg" controls playsinline preload="none"></video>
@@ -209,8 +210,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>IPO breakdown · Q.011</small>
         <h3>How would you break down an IPO from its RHP?</h3>
         <p>Carlsberg India's ₹3,673 crore IPO, read section by section. The company gets ₹0.</p>
-        <a class="btn sec" href="#q-read-rhp">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-read-rhp">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q010.mp4" poster="video/q010-cover.jpg" controls playsinline preload="none"></video>
@@ -218,8 +219,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Debt Series Ep 1 · Q.010</small>
         <h3>Same debt. Why is only one called risky?</h3>
         <p>Adani and Reliance each owe about ₹3.7 lakh crore. How to judge a company's capital structure in four steps.</p>
-        <a class="btn sec" href="#q-capital-structure">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-capital-structure">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q008.mp4" poster="video/q008-cover.jpg" controls playsinline preload="none"></video>
@@ -227,8 +228,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Episode 008 · Accounting</small>
         <h3>Depreciation goes up. Walk me through the three statements.</h3>
         <p>Expenses rise by ₹100, and cash goes up by ₹25. The IB technical question most candidates get wrong.</p>
-        <a class="btn sec" href="#q-depreciation">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-depreciation">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q007.mp4" poster="video/q007-cover.jpg" controls playsinline preload="none"></video>
@@ -236,8 +237,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Episode 007 · IPO</small>
         <h3>An IPO is only 70% subscribed. How can it still list?</h3>
         <p>Swara Baby Products got about 70% of the bids it needed, and still listed on 9 December. The rule most people miss.</p>
-        <a class="btn sec" href="#q-min-subscription">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-min-subscription">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q006.mp4" poster="video/q006-cover.jpg" controls playsinline preload="none"></video>
@@ -245,8 +246,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Episode 006 · IPO</small>
         <h3>Same revenue. Which is the bigger business?</h3>
         <p>OYO vs MakeMyTrip: gross vs net revenue.</p>
-        <a class="btn sec" href="#q-gross-vs-net">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-gross-vs-net">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q005.mp4" poster="video/q005-cover.jpg" controls playsinline preload="none"></video>
@@ -254,8 +255,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Episode 005 · Valuation</small>
         <h3>How do you value a company that loses money?</h3>
         <p>Zomato lost ₹816 crore in FY21. On its first day of trading, the market valued it at over ₹1 lakh crore. Here's how.</p>
-        <a class="btn sec" href="#q-negative-earnings">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-negative-earnings">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q004.mp4" poster="video/q004-cover.jpg" controls playsinline preload="none"></video>
@@ -263,8 +264,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Episode 004 · M&amp;A</small>
         <h3>What is goodwill?</h3>
         <p>AOL and Time Warner reported a $99 billion loss, yet no cash left the bank. The box on the balance sheet that explains it.</p>
-        <a class="btn sec" href="#q-goodwill">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-goodwill">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q003.mp4" poster="video/q003-cover.jpg" controls playsinline preload="none"></video>
@@ -272,8 +273,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Episode 003 · M&amp;A</small>
         <h3>Accretive or dilutive?</h3>
         <p>Facebook rejected him for a job, then paid $19 billion for his company. What it did to every shareholder's slice.</p>
-        <a class="btn sec" href="#q-accretion">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-accretion">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q002.mp4" poster="video/q002-cover.jpg" controls playsinline preload="none"></video>
@@ -281,8 +282,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <small>Episode 002 · M&amp;A</small>
         <h3>What happens to your shares in M&amp;A?</h3>
         <p>You own 100 Activision shares. Microsoft offers $95. Follow your shares from offer to payout.</p>
-        <a class="btn sec" href="#q-premium">Read the answer</a>
       </div>
+      <div class="eacts"><a class="btn sec" href="#q-premium">Read the answer</a></div>
     </div>
     <div class="ep small">
       <video src="video/q001.mp4" poster="video/q001-cover.jpg" controls playsinline preload="none"></video>
