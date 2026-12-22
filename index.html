@@ -102,6 +102,15 @@ aside h4{margin:0 0 8px;font-size:13px;color:var(--soft);font-weight:600}
 .example p{margin:0}
 .mistake{border:1px solid #F7C9BA;background:#FFF5F1;border-radius:10px;padding:16px 18px}
 .mistake p{margin:0}
+.reveal{margin:8px 0 28px}
+.reveal summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border:1.5px dashed var(--teal);background:var(--wash);border-radius:12px;padding:18px 20px}
+.reveal summary::-webkit-details-marker{display:none}
+.reveal summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.rv-t{font-weight:600;font-size:16px}
+.reveal[open] summary{border-style:solid;background:#fff;margin-bottom:24px}
+.reveal[open] .rv-t{display:none}.reveal[open] summary{justify-content:flex-start;padding:0;border:0}
+.reveal[open] .rv-b{background:#fff;color:var(--teal)}
+.rv-hide,.reveal[open] .rv-show{display:none}.reveal[open] .rv-hide{display:inline}
 .side{position:sticky;top:96px;display:flex;flex-direction:column;gap:16px}
 .card{border:1px solid var(--line);border-radius:12px;padding:18px}
 .card h3{font-size:16px;margin-bottom:8px}
@@ -559,11 +568,12 @@ function page(id){
   const x=Q[i],p=Q[i-1],n=Q[i+1];
   const rel=Q.filter(y=>y.t===x.t&&y.id!==x.id).slice(0,4);
   $("qbody").innerHTML='<p class="crumb"><a href="#questions">Questions</a> / '+esc(T[x.t])+'</p><div class="qpage"><article><h1>'+esc(x.q)+'</h1><div class="qmeta"><span class="tag">'+esc(T[x.t])+'</span><span class="tag lv">'+L[x.l]+'</span>'+(x.vid?'<span class="tag vd">Video episode</span>':'')+'</div>'
+  +'<details class="reveal"><summary><span class="rv-t">Try answering it yourself first.</span><span class="btn pri rv-b"><span class="rv-show">Show the answer</span><span class="rv-hide">Hide the answer</span></span></summary><div class="rv-body">'
   +'<div class="block"><h2>The short answer</h2><p class="short">'+esc(x.s)+'</p></div>'
   +'<div class="block"><h2>How to structure it</h2><ol>'+x.h.map(s=>'<li>'+esc(s)+'</li>').join("")+'</ol></div>'
   +'<div class="block"><h2>Worked example</h2><div class="example"><p>'+esc(x.e)+'</p></div></div>'
   +'<div class="block"><h2>Common mistake</h2><div class="mistake"><p>'+esc(x.m)+'</p></div></div>'
-  +'<button class="copy" type="button" id="copyBtn">Copy the short answer</button>'
+  +'<button class="copy" type="button" id="copyBtn">Copy the short answer</button></div></details>'
   +'<div class="pager">'+(p?'<a href="#q-'+p.id+'"><small>← Previous</small><b>'+esc(p.q)+'</b></a>':'<span></span>')+(n?'<a href="#q-'+n.id+'" style="text-align:right"><small>Next →</small><b>'+esc(n.q)+'</b></a>':'')+'</div></article>'
   +'<div class="side"><div class="card"><h3>Typically asked in</h3><p>'+esc(x.a)+'</p></div>'
   +(x.dl?'<div class="card"><h3>Free worksheet</h3><p style="margin-bottom:12px">Solve the case yourself on our printable PDF, with the answer key on the last page.</p><a class="btn pri" href="'+esc(x.dl)+'">Download PDF</a></div>':'')
