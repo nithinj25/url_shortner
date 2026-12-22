@@ -125,6 +125,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .soon{width:110px}.row{grid-template-columns:32px minmax(0,1fr)}.row .go{display:none}}
 .eps .ep:nth-child(n+4){display:none}
 </style>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -148,9 +150,72 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
   <div class="eps" id="episodes">
     <div class="ep">
+      <video src="video/case02.mp4" poster="video/case02-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>New · Case Solving for Finance · Ep 2/10</small>
+        <h3>The paper LBO: 5 minutes, no calculator</h3>
+        <p>The classic private equity interview test. Entry, exit, 3x and 25%, where the returns come from, and two twists.</p>
+        <a class="btn sec" href="#q-paper-lbo">Read the answer</a> <a class="btn pri" href="/download/case02.html">Free worksheet (PDF)</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q015.mp4" poster="video/q015-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Equity research · Q.015</small>
+        <h3>HDFC Bank at 13x. Cheap or broken?</h3>
+        <p>Mean reversion, the theme of Motilal Oswal's 31st Wealth Creation Study, turned into the interview answer.</p>
+        <a class="btn sec" href="#q-mean-reversion">Read the answer</a> <a class="btn pri" href="/download/q015.html">Free worksheet (PDF)</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/case01.mp4" poster="video/case01-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Case Solving for Finance · Ep 1/10</small>
+        <h3>How much would you pay for a chai stall?</h3>
+        <p>A real investment banking valuation case, solved step by step: recap, clarify, sanity check, build, value.</p>
+        <a class="btn sec" href="#q-chai-stall">Read the answer</a> <a class="btn pri" href="/download/case01.html">Free worksheet (PDF)</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q014.mp4" poster="video/q014-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>IPO case · Q.014</small>
+        <h3>PhonePe is back. Would you invest?</h3>
+        <p>It pulled its IPO in March. Now it's profitable and asking for up to $15 billion. How to crack the case in four questions.</p>
+        <a class="btn sec" href="#q-ipo-comeback">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q013.mp4" poster="video/q013-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Debt Series Ep 3 · Q.013</small>
+        <h3>The company can't pay. Now what?</h3>
+        <p>Vodafone Idea owed the government ₹1.58 lakh crore. Why the lender gave time, took a cut, and became a 49% owner.</p>
+        <a class="btn sec" href="#q-cant-repay">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q012.mp4" poster="video/q012-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>Debt Series Ep 2 · Q.012</small>
+        <h3>Would you lend Adani ₹10,000 Cr more?</h3>
+        <p>Five checks a credit analyst runs, with Adani Enterprises' September 2026 numbers.</p>
+        <a class="btn sec" href="#q-lend-more">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
+      <video src="video/q009.mp4" poster="video/q009-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>IPO breakdown · Q.011</small>
+        <h3>How would you break down an IPO from its RHP?</h3>
+        <p>Carlsberg India's ₹3,673 crore IPO, read section by section. The company gets ₹0.</p>
+        <a class="btn sec" href="#q-read-rhp">Read the answer</a>
+      </div>
+    </div>
+    <div class="ep small">
       <video src="video/q010.mp4" poster="video/q010-cover.jpg" controls playsinline preload="none"></video>
       <div>
-        <small>New · Debt Series Ep 1 · Q.010</small>
+        <small>Debt Series Ep 1 · Q.010</small>
         <h3>Same debt. Why is only one called risky?</h3>
         <p>Adani and Reliance each owe about ₹3.7 lakh crore. How to judge a company's capital structure in four steps.</p>
         <a class="btn sec" href="#q-capital-structure">Read the answer</a>
@@ -262,7 +327,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 <script>
 {
-const T={pe:"LBO & private equity",ma:"M&A",val:"Valuation",acc:"Accounting",fit:"Fit & deal discussion",cap:"Capital structure & debt"};
+const T={pe:"LBO & private equity",ma:"M&A",val:"Valuation",acc:"Accounting",fit:"Fit & deal discussion",cap:"Capital structure & debt",cs:"Case solving"};
 const TD={pe:"Leveraged buyouts, returns and what PE funds look for.",ma:"Premiums, accretion, synergies and deal structure.",val:"DCF, multiples and enterprise value.",acc:"The three statements and how they connect.",fit:"Why this career, and how to discuss a deal.",cap:"How much debt is too much, and how to judge it."};
 const L=["Core","Intermediate","Advanced"];
 const Q=[
@@ -284,6 +349,48 @@ h:["Start with cash flow: it pays the interest and the principal.","Then capital
 e:"A mature software company with recurring subscription revenue and low capex is a classic candidate. A cash-burning early-stage startup is not, whatever its growth rate.",
 m:"Choosing a high-growth, loss-making company. Growth without cash flow cannot carry debt.",
 a:"PE associate and senior associate interviews"},
+{id:"read-rhp",t:"fit",l:1,vid:"video/q009.mp4",ep:"Q.011",q:"How would you break down an IPO from its RHP?",
+s:"Work through five sections. Objects of the Offer: where the money goes (fresh issue vs offer for sale). Financials: clean the revenue (net of excise or pass-throughs) and check profit quality. Peers: compare margins with listed competitors. Basis for Offer Price: test the valuation multiple against peers. Risk Factors: skip the boilerplate and find the risks that come with numbers.",
+h:["Objects of the Offer: fresh issue vs OFS, and the seller's cost.","Financials: net revenue, margins, one-offs.","Peers: margins and returns vs listed competitors.","Basis for Offer Price: P/E or EV/EBITDA vs peers.","Risk Factors: concentration, related-party terms, regulation."],
+e:"Carlsberg India's ₹3,673 crore IPO (RHP, Dec 2026) is a 100% offer for sale, so the company receives ₹0. The parent's weighted average cost is ₹34.81 a share vs a ₹425 band top. FY26 revenue from operations was ₹8,709 crore but net revenue ₹3,892 crore after excise. Profit ₹535 crore vs United Breweries' ₹413 crore. At ₹425 the company is valued at about ₹24,485 crore (~46x profit) vs UB's P/E of 83x. Tuborg Strong is 72.6% of gross sales, seven states 91.3%, and the royalty to the parent is 1.8% under a side letter vs up to 5% in the contract.",
+m:"Looking only at the price band and the grey market premium.",
+a:"Equity research, ECM and IB interviews"},
+{id:"paper-lbo",t:"cs",l:2,vid:"video/case02.mp4",ep:"Case 2",dl:"/download/case02.html",q:"Paper LBO: a company makes ₹100 Cr of EBITDA. You buy it at 10x with 60% debt and sell in five years. What's your return?",
+s:"Entry: ₹1,000 Cr price, ₹600 Cr debt, ₹400 Cr equity. If EBITDA grows to ₹150 Cr, ₹300 Cr of debt is repaid and you exit at 10x, the business sells for ₹1,500 Cr; after ₹300 Cr of remaining debt you take home ₹1,200 Cr. That is 3.0x your money, roughly 25% a year (a 5-year shortcut: 2x ≈ 15%, 3x ≈ 25%).",
+h:["Entry: price = EBITDA × multiple; split into debt and equity.","Exit: exit EBITDA × exit multiple, minus remaining debt.","MOIC = equity out ÷ equity in; convert with the 5-year shortcut.","Bridge the gain: EBITDA growth, debt paydown, multiple change.","Stress it: no debt, lower exit multiple."],
+e:"Gain of ₹800 Cr = ₹500 Cr from EBITDA growth (₹50 Cr × 10) + ₹300 Cr from debt paydown + ₹0 from the multiple. With no debt the same deal returns 1.8x (₹1,800 Cr back on ₹1,000 Cr), about 12.5% a year: leverage roughly doubles the yearly return. Exiting at 8x instead of 10x cuts it to 2.25x, about 17.6% a year. The biryani chain is a hypothetical interview case.",
+m:"Trying to build a full model in your head, and relying on multiple expansion for the return.",
+a:"Private equity and leveraged finance interviews"},
+{id:"mean-reversion",t:"val",l:2,vid:"video/q015.mp4",ep:"Q.015",dl:"/download/q015.html",q:"A stock trades far below its own 10-year average P/E. Is it cheap or broken?",
+s:"Don't say cheap on reflex. Use mean reversion: returns, earnings and valuations drift from their average and tend to come back, but not always and not on a schedule. Ask three questions. Is the old average still the right average? Why is it below it today, and is that temporary or permanent? What brings it back, and when? Call it cheap only once you can answer all three; otherwise it may be a value trap.",
+h:["Measure the divergence: (current P/E − average) ÷ average.","Is the historical average still relevant (growth, risk, business mix)?","Temporary vs permanent cause of the de-rating.","Catalyst and timing: the same upside over 6 years is half the annual return of 3 years.","Name the value-trap risk."],
+e:"Motilal Oswal's 31st Wealth Creation Study (Dec 2026) is themed 'Mean Reversion – Exploiting the Extremes'. As of October 2026, HDFC Bank traded at 13.3x P/E vs a 10-year average of 21.5x (about 38% below), and TCS at 16.6x vs 25.7x. Infosys at 200x+ earnings in March 2000 returned about 9% a year to 2026 vs 11% for the Nifty; Bharat Electronics at about 10x in FY13 returned 31% a year to FY26. After weak Nifty years (avg −28%) the next 12 months averaged +47%; after strong years (+56%) just +2%. Nestlé India's profit fell 25% after the 2015 Maggi crisis, then grew 22% a year for three years. Not investment advice.",
+m:"Calling a low P/E cheap without asking why it fell, or ignoring how long reversion could take.",
+a:"Equity research, asset management and PE interviews"},
+{id:"chai-stall",t:"cs",l:1,vid:"video/case01.mp4",ep:"Case 1",dl:"/download/case01.html",q:"How much would you pay for a chai stall outside Mumbai's CST station?",
+s:"Don't guess a number. Recap the case, clarify the inputs, sanity-check them, build profit from the bottom up, then value it as earnings multiplied by the years you trust them. At 1,000 cups a day and ₹15 a cup, with ₹6 cost per cup and ₹1 lakh fixed costs, profit is ₹1.7 lakh a month, or ₹1.3 lakh after paying yourself a ₹40,000 salary (about ₹15.6 lakh a year). About three years of that is roughly ₹45 lakh, but only after you have read the permit.",
+h:["Recap the case in one line.","Clarify: who runs it, volume, price, costs, permit.","Sanity check: 1,000 cups in 14 hours is one every 50 seconds.","Build: revenue, contribution per cup, fixed costs, break-even.","Include the owner's salary as a cost.","Value: earnings × years you trust them, then name the biggest risk."],
+e:"Revenue ₹15,000 a day (₹4.5 lakh a month). Each cup leaves ₹9, so ₹1 lakh of fixed costs needs about 370 cups a day to break even. Profit ₹1.7 lakh a month; minus a ₹40,000 salary, ₹1.3 lakh. A ₹2 price rise lifts profit 35%; 30% fewer customers cuts it almost in half (operating leverage). Three years of real profit ≈ ₹45 lakh: payback under three years, about a 35% return, high because the value sits in the location and the permit.",
+m:"Guessing a price without building the numbers, and forgetting that the owner's own time is a cost.",
+a:"Investment banking, PE and consulting interviews"},
+{id:"ipo-comeback",t:"fit",l:2,vid:"video/q014.mp4",ep:"Q.014",q:"A company pulled its IPO, then came back months later at a higher valuation. Would you invest?",
+s:"Ask four things. Why now: what changed in the numbers, and is the improvement clean of one-offs? Where from: which segment drives the profit? Who is selling: a fresh issue funds the company, an offer for sale pays existing holders. What breaks it: the regulatory or concentration risk the valuation ignores. Then weigh the price against how durable the earnings are.",
+h:["Why now: what changed since the pause (profit, growth, cash flow).","Quality: one-time gains, accounting changes, lower stock-based pay.","Source of profit: which segment, and is it the one in the pitch?","Who's selling: fresh issue vs offer for sale.","Risk: regulation, market share caps, pricing rules.","Price: valuation vs the earnings you can rely on."],
+e:"PhonePe paused its IPO on 16 March 2026 citing geopolitical tensions and market volatility. In H1 FY27 (April to September 2026) it posted its first consolidated profit, ₹201.2 crore, vs a ₹1,249.7 crore loss a year earlier, with no one-time gains; revenue rose 25% to ₹4,889 crore and lending revenue rose 143% to ₹901.9 crore. The planned ₹12,000 crore IPO is a 100% offer for sale (Walmart sells part; Tiger Global and Microsoft exit) at up to a $15 billion valuation. PhonePe's UPI share was about 45% in October 2026, against NPCI's 30% cap with a 31 December 2026 deadline.",
+m:"Treating the first profitable half-year as proof the story is settled, and ignoring who receives the IPO money.",
+a:"Equity research, ECM and IB interviews"},
+{id:"cant-repay",t:"cap",l:2,vid:"video/q013.mp4",ep:"Q.013",q:"A company can't repay its debt. What happens, and what would you do as the lender?",
+s:"An individual's lender seizes the collateral. A company's lender first asks whether the business is worth more alive or dead. If dead, insolvency and asset sales. If alive, restructure: extend the timeline (the lender waits), cut the principal (a haircut, the lender loses), or convert debt into equity (existing shareholders are diluted). Say who bears the cost of each.",
+h:["Equity absorbs losses first; negative equity means the cushion is gone.","Liquidation value vs going-concern value decides the path.","Extend: defer or reschedule payments.","Cut: a haircut on principal or interest.","Convert: debt-for-equity swap, which dilutes existing owners."],
+e:"Vodafone Idea, September 2026: equity of −₹44,298 crore and about ₹1.58 lakh crore of spectrum and AGR dues owed to the government, with bank debt of only ₹943 crore. After the 2019 Supreme Court AGR ruling (₹58,254 crore vs its own ₹21,533 crore estimate), the government froze ₹87,695 crore of AGR dues (payments capped at ₹124 crore a year till 2031), reworked them to ₹64,046 crore (−27%), and converted ₹16,133 crore (2023) and ₹36,950 crore (2025) into shares at ₹10, the face value, vs a market price of ₹6.89 in 2023. It now owns 48.99%; at ₹11.70 (11 Dec 2026) those shares are worth about ₹62,000 crore. Reliance Communications, by contrast, went into insolvency.",
+m:"Saying the lender just takes the assets, or listing restructuring options without saying who bears the cost.",
+a:"Credit, restructuring, IB and corporate banking interviews"},
+{id:"lend-more",t:"cap",l:2,vid:"video/q012.mp4",ep:"Q.012",q:"A company already has significant debt. Would you lend it more?",
+s:"Don't decide on gross debt. Check net debt, net debt ÷ EBITDA and its direction, the debt service coverage ratio, the quality of profit (EBITDA vs net profit), and what the market already charges (rating and bond yields). Then price the loan rather than just approve or reject it.",
+h:["Net debt, not gross debt.","Leverage: net debt ÷ EBITDA, and whether it is rising or falling.","Debt service: DSCR = EBITDA ÷ (interest + scheduled repayments).","Profit quality: depreciation and one-offs can separate EBITDA from profit.","Market check: credit rating and the yield on its latest bonds."],
+e:"Adani Enterprises, September 2026: gross debt ₹90,006 crore, cash ₹22,332 crore, net debt ₹67,675 crore, net debt/EBITDA 3.21x. H1 FY27 EBITDA rose 56% to ₹11,958 crore. Q2 DSCR 2.36x. Q2 EBITDA +62% while profit to shareholders fell 55% as Navi Mumbai airport depreciation began. Rated AA (up from AA-), it raised public NCDs in December 2026 at up to 9.25%, and the issue closed early.",
+m:"Answering yes or no from the total debt figure alone.",
+a:"Credit, IB and corporate banking interviews"},
 {id:"capital-structure",t:"cap",l:1,vid:"video/q010.mp4",ep:"Q.010",q:"How do you judge a company's capital structure?",
 s:"Never stop at total debt. Subtract cash to get net debt, compare net debt with yearly earnings (net debt ÷ EBITDA), and match the debt to how steady the business's cash flows are. Then check the holding company separately from the operating companies. There is no single right amount of debt.",
 h:["Define it: the mix of debt and equity funding the business.","Net debt = total debt − cash.","Leverage = net debt ÷ EBITDA (years of earnings to repay).","Business type: long-life infrastructure can carry more debt than cyclical businesses.","Holding company vs group companies."],
@@ -458,6 +565,7 @@ function page(id){
   +'<button class="copy" type="button" id="copyBtn">Copy the short answer</button>'
   +'<div class="pager">'+(p?'<a href="#q-'+p.id+'"><small>← Previous</small><b>'+esc(p.q)+'</b></a>':'<span></span>')+(n?'<a href="#q-'+n.id+'" style="text-align:right"><small>Next →</small><b>'+esc(n.q)+'</b></a>':'')+'</div></article>'
   +'<div class="side"><div class="card"><h3>Typically asked in</h3><p>'+esc(x.a)+'</p></div>'
+  +(x.dl?'<div class="card"><h3>Free worksheet</h3><p style="margin-bottom:12px">Solve the case yourself on our printable PDF, with the answer key on the last page.</p><a class="btn pri" href="'+esc(x.dl)+'">Download PDF</a></div>':'')
   +(x.vid?'<div class="card"><h3>Watch episode '+esc(x.ep)+'</h3><p style="margin-bottom:12px">The 90-second visual version of this answer.</p><video src="'+esc(x.vid)+'" poster="'+esc(x.vid.replace('.mp4','-cover.jpg'))+'" controls playsinline preload="none" style="width:100%;border-radius:10px;aspect-ratio:9/16;object-fit:cover"></video></div>':'')
   +'<div class="card"><h3>More in '+esc(T[x.t])+'</h3><ul>'+rel.map(y=>'<li><a href="#q-'+y.id+'">'+esc(y.q)+'</a></li>').join("")+'</ul></div></div></div>';
   $("copyBtn").addEventListener("click",e=>{const b=e.currentTarget;navigator.clipboard.writeText(x.q+"\n\n"+x.s).then(()=>{b.textContent="Copied"},()=>{b.textContent="Copy not available here"})});
