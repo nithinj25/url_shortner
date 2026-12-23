@@ -167,9 +167,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
   <div class="eps" id="episodes">
     <div class="ep">
+      <video src="video/case03.mp4" poster="video/case03-cover.jpg" controls playsinline preload="none"></video>
+      <div>
+        <small>New · Case Solving for Finance · Ep 3/10</small>
+        <h3>How many ATMs are in India?</h3>
+        <p>A classic guesstimate from consulting and banking interviews: clarify, start with people, flip to the machine, sanity-check.</p>
+      </div>
+      <div class="eacts"><a class="btn sec" href="#q-atm-guesstimate">Read the answer</a></div>
+    </div>
+    <div class="ep small">
       <video src="video/case02.mp4" poster="video/case02-cover.jpg" controls playsinline preload="none"></video>
       <div>
-        <small>New · Case Solving for Finance · Ep 2/10</small>
+        <small>Case Solving for Finance · Ep 2/10</small>
         <h3>The paper LBO: 5 minutes, no calculator</h3>
         <p>The classic private equity interview test. Entry, exit, 3x and 25%, where the returns come from, and two twists.</p>
       </div>
@@ -372,6 +381,12 @@ h:["Objects of the Offer: fresh issue vs OFS, and the seller's cost.","Financial
 e:"Carlsberg India's ₹3,673 crore IPO (RHP, Dec 2026) is a 100% offer for sale, so the company receives ₹0. The parent's weighted average cost is ₹34.81 a share vs a ₹425 band top. FY26 revenue from operations was ₹8,709 crore but net revenue ₹3,892 crore after excise. Profit ₹535 crore vs United Breweries' ₹413 crore. At ₹425 the company is valued at about ₹24,485 crore (~46x profit) vs UB's P/E of 83x. Tuborg Strong is 72.6% of gross sales, seven states 91.3%, and the royalty to the parent is 1.8% under a side letter vs up to 5% in the contract.",
 m:"Looking only at the price band and the grey market premium.",
 a:"Equity research, ECM and IB interviews"},
+{id:"atm-guesstimate",t:"cs",l:1,vid:"video/case03.mp4",ep:"Case 3",q:"Guesstimate: how many ATMs are there in India?",
+s:"Clarify (bank ATMs, today), then size demand and supply. About 140 crore people, ~70% adults = ~100 crore; ~50% use ATMs = ~50 crore; ~2 withdrawals a month = ~100 crore a month, ~3.3 crore a day. One ATM serves ~150 withdrawals a day (12 busy hours, one every ~5 minutes). 3.3 crore ÷ 150 ≈ 2.2 lakh ATMs, about one per 6,500 people.",
+h:["Clarify scope: bank ATMs only, as of today.","Pick a driver: people who need cash.","Demand: adults × ATM users × withdrawals per month.","Supply: withdrawals one machine can handle a day.","Sanity-check: people per ATM.","Add an insight: the trend and why."],
+e:"RBI data reported by NDTV Profit: 2,18,815 ATMs in March 2024, 2,09,331 in March 2026 and 2,09,812 in July 2026, so the estimate of ~2.2 lakh is within about 5%. The count is shrinking as UPI replaces cash, which is the insight that lifts a good answer to a great one. The 70%, 50%, twice a month and 150 a day are interview-style assumptions.",
+m:"Jumping to a number without structure, or skipping the sanity check.",
+a:"Consulting, investment banking and equity research interviews"},
 {id:"paper-lbo",t:"cs",l:2,vid:"video/case02.mp4",ep:"Case 2",dl:"/download/case02.html",q:"Paper LBO: a company makes ₹100 Cr of EBITDA. You buy it at 10x with 60% debt and sell in five years. What's your return?",
 s:"Entry: ₹1,000 Cr price, ₹600 Cr debt, ₹400 Cr equity. If EBITDA grows to ₹150 Cr, ₹300 Cr of debt is repaid and you exit at 10x, the business sells for ₹1,500 Cr; after ₹300 Cr of remaining debt you take home ₹1,200 Cr. That is 3.0x your money, roughly 25% a year (a 5-year shortcut: 2x ≈ 15%, 3x ≈ 25%).",
 h:["Entry: price = EBITDA × multiple; split into debt and equity.","Exit: exit EBITDA × exit multiple, minus remaining debt.","MOIC = equity out ÷ equity in; convert with the 5-year shortcut.","Bridge the gain: EBITDA growth, debt paydown, multiple change.","Stress it: no debt, lower exit multiple."],
